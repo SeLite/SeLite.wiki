@@ -16,7 +16,8 @@ If you feel confidential about anything, either
 
 #### Peter Kehl ####
 I develop SeLite since 2011. It brings automation to non-programmers, directly in a browser. I love SeLite because it allows people to reuse and share their work.<br>
-https://github.com/peter-kehl, peter.kehl at gmail, Sydney, Australia
+https://github.com/peter-kehl, peter.kehl at gmail, Sydney, Australia<br>
+https://www.linkedin.com/in/peterkehl https://www.facebook.com/peter.kehl.ca
 
 | Name                               | Communication <br> style preference |                          |  Involvement<br>with<br>people     |                                                    |                                    | Technical<br> involvement           |                    | | |
 |:-----------------------------------|:------------------------------------|:-------------------------|:-----------------------------------|:---------------------------------------------------|:--------------------------------|:------------------------------------|:-----|:------------|:-------------------------------------------------------|

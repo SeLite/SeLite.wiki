@@ -16,6 +16,9 @@ See who accepted invitations to GitHub organizations:
 | Selenium | https://github.com/orgs/SeleniumHQ/people | http://www.feed43.com/4357825215610455.xml |
 | SeLite | https://github.com/orgs/SeLite/people | http://www.feed43.com/5302645804114685.xml |
 
-Before inviting to [SeLite organization](https://github.com/orgs/SeLite/people), contact them by email, LinkedIn or Facebook.  Apply [How to Find Almost Any GitHub User’s Email Address](https://www.sourcecon.com/how-to-find-almost-any-github-users-email-address).
+Before inviting to [SeLite organization](https://github.com/orgs/SeLite/people):
+1. Contact them by email, LinkedIn or Facebook.  Apply [How to Find Almost Any GitHub User’s Email Address](https://www.sourcecon.com/how-to-find-almost-any-github-users-email-address).
+2. Once they agree to join, first email them an instruction with a screenshot on how to make the fact that they join visible to public.
+3. Only then invite them. Follow up if they don't accept, or if they accept but don't change the visibility to public.
 
 A few Selenium groups on LinkedIn didn't seem worthwhile.

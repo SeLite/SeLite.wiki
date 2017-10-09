@@ -1,0 +1,9 @@
+## Research
+* Mozilla WebExtensions
+ * [dev. docs](https://developer.mozilla.org/en-US/Add-ons/WebExtensions)
+ * [new API](https://wiki.mozilla.org/WebExtensions/NewAPIs)
+* New [Selenium IDE](https://github.com/SeleniumHQ/selenium-ide). It needs contribution to allow plugins.
+
+## Research, migrate & test SeLite for new Selenium IDE
+* First, run new Selenium IDE. See https://github.com/SeleniumHQ/selenium-ide/README.md.
+* Then figure out how to integrate SeLite.

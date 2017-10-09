@@ -1,6 +1,4 @@
-"Spam" people who may be interested in SeLite. You were probably contacted in a similar way.
-
-People who starred, watched or outsiders who contributed to Selenium (old), Selenium IDE (new), SideeX, SeLite. Last added show up at the top. Subscribe to RSS.
+Focus on people who starred, watched or outsiders who contributed to Selenium (old), Selenium IDE (new), SideeX, SeLite. Last added show up at the top. Subscribe to RSS.
 
 | Project         | Stargazers | Stargazers RSS | Watchers | Watchers RSS | Contributors |
 |:---------|:-------------|:-------------------|:------------|:-----------------|:---------------|

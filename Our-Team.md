@@ -1,13 +1,24 @@
 Are you a new contributor to @SeLite? Welcome.
 
-Please shine: add yourself to the top. If you feel confidential about any field, either
+Please add yourself to the top: Shine. In the first section, write about yourself. (It's a free-text with suggested questions.) Then fill-in the table below.
+
+## About yourself ##
+Why are you contributing?
+* Personal objectives
+* Why did you choose SeLite?
+* Contact channels: GitHub username, email, Skype/phone,IM, timezone or location
+
+If you feel confidential about anything, either
  * obfuscate it, or
- * add it to https://github.com/orgs/SeLite/projects/1 (which is not public but for the team only), or
+ * add it as a note to [_SeLite_](https://github.com/SeLite/) > project [Team-only](https://github.com/orgs/SeLite/projects/1) (which is not public, but for the team only), or
  * don't publish at all, but mark it here as 'private'.
 
-To write a checkbox, write two square brackets with an `x` in between: `[x]`.
 
-| Contact |                      |       |                      | Why are you contributing? |                                                                         | Communication<br> style |  |
-|:--------|:---------------------|:------|:---------------------|:--------------------------|:----------------------------------|:------------------------|:-|:---------------|:-----------------------------|:--------------------------------|
-| Name    | GitHub <br> username | Email | Timezone<br> or city | Personal<br> objectives   | Why did you<br> choose SeLite? | Communication<br> in batches | Communication <br>interactive |
-| Peter Kehl | [peter-kehl](https://github.com/peter-kehl) | peter.kehl at gmail | Help non-programmers automate | Automation direct in browser | [x] | less |
+#### Peter Kehl ####
+I develop SeLite since 2011. It brings automation to non-programmers, directly in a browser. I love SeLite because it allows people to reuse and share their work.<br>
+https://github.com/peter-kehl, peter.kehl at gmail, Sydney, Australia
+
+| Name                               | Communication <br> style preference |                          |  Involvement<br>with<br>people     |                                                    |                                    | Technical<br> involvement           |                    | | |
+|:-----------------------------------|:------------------------------------|:-------------------------|:-----------------------------------|:---------------------------------------------------|:--------------------------------|:------------------------------------|:-----|:------------|:-------------------------------------------------------|
+|                                    | In batches                          | Interactive/<br>frequent | Reaching<br> out to<br> developers | Reaching<br> out to<br> Mozilla or<br> Selenium HQ | "Marketing"<br> to users  | Review<br> SeLite<br> Documentation | Test | Create demos | Code<br> Javascript<br> for Mozilla<br> WebExtensions |
+| Peter Kehl                         | X                                   |                          |           | | | | | | |

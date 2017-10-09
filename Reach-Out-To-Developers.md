@@ -9,10 +9,11 @@ People who starred, watched or outsiders who contributed to Selenium (old), Sele
 | SeLite     | https://github.com/SeLite/SeLite/stargazers | http://www.feed43.com/7441874010825887.xml | https://github.com/SeLite/SeLite/watchers | http://www.feed43.com/1033117341768064.xml | https://github.com/SeLite/SeLite/graphs/contributors |
 | SeLite SelBlocksGlobal | https://github.com/SeLite/SelBlocksGlobal/stargazers | http://www.feed43.com/8056615063813000.xml | https://github.com/SeLite/SelBlocksGlobal/watchers | http://www.feed43.com/0773438008524364.xml | https://github.com/SeLite/SelBlocksGlobal/graphs/contributors |
 | SeLite.GitHub.io | https://github.com/SeLite/SeLite.github.io/stargazers | http://www.feed43.com/1585150761475871.xml | https://github.com/SeLite/SeLite.github.io/watchers | http://www.feed43.com/4571201500114134.xml | https://github.com/SeLite/SeLite.github.io/graphs/contributors |
-| SideeX | https://github.com/SideeX /SideeX /stargazers | http://www.feed43.com/3567542443002416.xml | https://github.com/SideeX /SideeX /watchers | http://www.feed43.com/0203602380848701.xml | https://github.com/SideeX /SideeX /graphs/contributors |
+| SideeX | https://github.com/SideeX/SideeX/stargazers | http://www.feed43.com/3567542443002416.xml | https://github.com/SideeX/SideeX/watchers | http://www.feed43.com/0203602380848701.xml | https://github.com/SideeX/SideeX/graphs/contributors |
 
 See who accepted invitations to GitHub organizations:
-| Project | Oganization on GitHub | RSS |
+
+| Project | Organization on GitHub | RSS |
 |:--------|:----------------------|:----|
 | Selenium | https://github.com/orgs/SeleniumHQ/people | http://www.feed43.com/4357825215610455.xml |
 | SeLite | https://github.com/orgs/SeLite/people | http://www.feed43.com/5302645804114685.xml |

@@ -23,6 +23,6 @@ Before inviting to [SeLite organization](https://github.com/orgs/SeLite/people):
    1. First email them an instruction with a screenshot on how to make the fact that they join visible to public.
    2. Only then invite them. GitHub doesn't allow custom wording in the invitations (unlike LinkedIn, for example).
 3. Follow up if they don't accept, or if they accept but don't change the visibility to public.
- * See https://github.com/orgs/SeLite/people > pending ivitations.
+ * See https://github.com/orgs/SeLite/people > pending invitations > button 'Edit invitation'.
 
 Ignore a few Selenium groups on LinkedIn. (Low traffic, few  responses.)

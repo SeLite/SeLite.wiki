@@ -3,8 +3,8 @@ SeLite needs integrating with new Selenium IDE. That's because Mozilla is changi
 
 ## Research
 * Mozilla WebExtensions
- * [dev. docs](https://developer.mozilla.org/en-US/Add-ons/WebExtensions)
- * [new API](https://wiki.mozilla.org/WebExtensions/NewAPIs)
+  * [dev. docs](https://developer.mozilla.org/en-US/Add-ons/WebExtensions)
+  * [new API](https://wiki.mozilla.org/WebExtensions/NewAPIs)
 * New [Selenium IDE](https://github.com/SeleniumHQ/selenium-ide). It needs contribution to allow plugins.
 
 ## Research, migrate & test SeLite for new Selenium IDE

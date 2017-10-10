@@ -1,4 +1,4 @@
-Focus on people who starred, watched or outsiders who contributed to Selenium (old), Selenium IDE (new), SideeX, SeLite. Last added show up at the top. Subscribe to RSS.
+Focus on people who starred, watched or contributed to Selenium (old), Selenium IDE (new), SideeX, SeLite. Those added as last show up at the top. Subscribe to RSS.
 
 | Project         | Stargazers | Stargazers RSS | Watchers | Watchers RSS | Contributors |
 |:---------|:-------------|:-------------------|:------------|:-----------------|:---------------|
@@ -17,8 +17,12 @@ See who accepted invitations to GitHub organizations:
 | SeLite | https://github.com/orgs/SeLite/people | http://www.feed43.com/5302645804114685.xml |
 
 Before inviting to [SeLite organization](https://github.com/orgs/SeLite/people):
-1. Contact them by email, LinkedIn or Facebook.  Apply [How to Find Almost Any GitHub User’s Email Address](https://www.sourcecon.com/how-to-find-almost-any-github-users-email-address).
-2. Once they agree to join, first email them an instruction with a screenshot on how to make the fact that they join visible to public.
-3. Only then invite them. Follow up if they don't accept, or if they accept but don't change the visibility to public.
+1. Contact them by email, LinkedIn or Facebook.<br>
+  To get an email address, visit `https://api.github.com/users/userNameHere/events/public` and search for `email:`.  (See [How to Find Almost Any GitHub User’s Email Address](https://www.sourcecon.com/how-to-find-almost-any-github-users-email-address) for details).
+2. Once they agree to join
+   1. First email them an instruction with a screenshot on how to make the fact that they join visible to public.
+   2. Only then invite them. GitHub doesn't allow custom wording in the invitations (unlike LinkedIn, for example).
+3. Follow up if they don't accept, or if they accept but don't change the visibility to public.
+ * See https://github.com/orgs/SeLite/people > pending ivitations.
 
-A few Selenium groups on LinkedIn didn't seem worthwhile.
+Ignore a few Selenium groups on LinkedIn. (Low traffic, few  responses.)

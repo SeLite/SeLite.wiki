@@ -1,5 +1,5 @@
 ## Background
-SeLite needs integration with new Selenium IDE. That's because Mozilla is changing its API. It's good of the users, but it brings temporary pain for developers of SeLite and Selenium. Let's accept it and go forward.
+SeLite needs integrating with new Selenium IDE. That's because Mozilla is changing its API (to "WebExtensions"). It's good for the users, but it brings temporary pain for developers of SeLite and Selenium IDE. Let's accept it. Due to a deadline by Mozilla, we have to do this by mid November 2017.
 
 ## Research
 * Mozilla WebExtensions

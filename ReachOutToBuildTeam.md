@@ -26,3 +26,5 @@ Before inviting to [SeLite organization](https://github.com/orgs/SeLite/people):
  * See https://github.com/orgs/SeLite/people > pending invitations > button 'Edit invitation'.
 
 Ignore a few Selenium groups on LinkedIn. (Low traffic, few  responses.)
+
+If you are a contributor, see [_SeLite_](https://github.com/SeLite/) > project [Reach out to build team](https://github.com/orgs/SeLite/projects/2) (which is not public, but for the team only)

@@ -1,4 +1,4 @@
-Are you a new contributor to @SeLite? Welcome.
+Are you a new contributor to [SeLite](https://github.com/SeLite)? Welcome.
 
 Please add yourself to the top: Shine. In the first section, write about yourself. (It's a free-text with suggested questions.) Then fill-in the table below.
 
@@ -10,7 +10,7 @@ Why are you contributing?
 
 If you feel confidential about anything, either
  * obfuscate it, or
- * add it as a note to [_SeLite_](https://github.com/SeLite/) > project [Team-only](https://github.com/orgs/SeLite/projects/1) (which is not public, but for the team only), or
+ * add it as a note to [_SeLite_](https://github.com/SeLite/) > project [Team](https://github.com/orgs/SeLite/projects/1) (which is not public, but for the team only), or
  * don't publish at all, but mark it here as 'private'.
 
 

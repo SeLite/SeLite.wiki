@@ -19,7 +19,7 @@ I develop SeLite since 2011. It brings automation to non-programmers, directly i
 https://github.com/peter-kehl, peter.kehl at gmail, Sydney, Australia<br>
 https://www.linkedin.com/in/peterkehl https://www.facebook.com/peter.kehl.ca
 
-| Name                               | Communication <br> style preference |                          |  Involvement<br>with<br>people     |                                                    |                                    | Technical<br> involvement           |                    | | |
+| Name                               | Communication <br> preference      |                          |  Involvement<br>with<br>groups     |                                                    |                                    | Technical<br> involvement           |                    | | |
 |:-----------------------------------|:------------------------------------|:-------------------------|:-----------------------------------|:---------------------------------------------------|:--------------------------------|:------------------------------------|:-----|:------------|:-------------------------------------------------------|
 |                                    | In batches                          | Interactive/<br>frequent | [Reach<br> out to<br> developers](ReachOutToBuildTeam) | Reaching<br> out to<br> Mozilla or<br> Selenium HQ | "Marketing"<br> to users  | [Review<br> SeLite<br> Documentation](https://github.com/SeLite/SeLite.github.io/projects) | Test | Create demos | Code<br> Javascript<br> for Mozilla<br> WebExtensions |
 | Peter Kehl                         | X                                   |                          | Please take this off me.          | | | | | | |

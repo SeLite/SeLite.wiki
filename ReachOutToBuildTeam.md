@@ -18,7 +18,7 @@ See who accepted invitations to GitHub organizations:
 
 Before inviting to [SeLite organization](https://github.com/orgs/SeLite/people):
 1. Contact them by email, LinkedIn or Facebook.<br>
-  To get an email address, visit `https://api.github.com/users/userNameHere/events/public` and search for `email:`.  (See [How to Find Almost Any GitHub User’s Email Address](https://www.sourcecon.com/how-to-find-almost-any-github-users-email-address) for details).
+  To get an email address, visit `https://api.github.com/users/userNameHere/events/public` and search for `email`.  (See [How to Find Almost Any GitHub User’s Email Address](https://www.sourcecon.com/how-to-find-almost-any-github-users-email-address) for details).
 2. Once they agree to join
    1. First email them an instruction with a screenshot on how to make the fact that they join visible to public.
    2. Only then invite them. GitHub doesn't allow custom wording in the invitations (unlike LinkedIn, for example).

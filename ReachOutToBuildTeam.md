@@ -9,6 +9,8 @@ Focus on people who starred, watched or contributed to Selenium (old), Selenium 
 | SeLite.GitHub.io | https://github.com/SeLite/SeLite.github.io/stargazers | http://www.feed43.com/1585150761475871.xml | https://github.com/SeLite/SeLite.github.io/watchers | http://www.feed43.com/4571201500114134.xml | https://github.com/SeLite/SeLite.github.io/graphs/contributors |
 | SideeX | https://github.com/SideeX/SideeX/stargazers | http://www.feed43.com/3567542443002416.xml | https://github.com/SideeX/SideeX/watchers | http://www.feed43.com/0203602380848701.xml | https://github.com/SideeX/SideeX/graphs/contributors |
 
+[SeLite Wiki history](https://github.com/SeLite/SeLite/wiki.atom).
+
 See who accepted invitations to GitHub organizations:
 
 | Project | Organization on GitHub | RSS |

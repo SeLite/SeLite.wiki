@@ -1,6 +1,6 @@
-Are you a new contributor to [SeLite](https://github.com/SeLite)? Welcome.
+Welcome to [SeLite](https://github.com/SeLite).
 
-Please add yourself to the top: Shine. In the first section, write about yourself. (It's a free-text with suggested questions.) Then fill-in the table below.
+Are you a new contributor? Introduce yourself here. In the first section, write about yourself. (It's a free-text with suggested questions.) Then fill-in the table below. Add yourself to the top of both parts - shine.
 
 ## About yourself ##
 Why are you contributing?
